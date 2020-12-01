@@ -1,6 +1,6 @@
 Examples shown below
 
-Creating a punishment
+Creating a basic punishment
 ```java
 public class LoseCoinsPunishment extends Punishment {
 
