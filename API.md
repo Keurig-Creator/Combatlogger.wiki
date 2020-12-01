@@ -1,6 +1,6 @@
 Examples shown below
 
-```
+```java
 public class LoseCoinsPunishment extends Punishment {
 
 	public LoseCoinsPunishment() {
