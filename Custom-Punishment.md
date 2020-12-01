@@ -1,7 +1,5 @@
 # How to create a custom punishment
 
-## Custom Punishments
-
 Creating a basic punishment
 ```java
 public class LoseCoinsPunishment extends Punishment {
