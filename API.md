@@ -22,7 +22,7 @@ To register your custom punishment
 PunishmentManager.registerPunishment(new LoseCoinsPunishment());
 ```
 
-by default the class does not register the Listener but to do so you can specify plugin
+by default the class does not register Listener, but to do so you can specify your `JavaPlugin`
 ```java
 PunishmentManager.registerPunishment(new LoseCoinsPunishment(), this);
 ```
