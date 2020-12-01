@@ -1,7 +1,8 @@
 Examples shown below
 
 
-`public class LoseCoinsPunishment extends Punishment {
+`java
+public class LoseCoinsPunishment extends Punishment {
 
 	public LoseCoinsPunishment() {
 		super("LOOSECOINS", 1);
