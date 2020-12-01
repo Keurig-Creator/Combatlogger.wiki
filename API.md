@@ -4,7 +4,7 @@ Examples shown below
 public class LoseCoinsPunishment extends Punishment {
 
 	public LoseCoinsPunishment() {
-		super("LOOSECOINS", 1);
+		super("LOSECOINS", 1);
 	}
 
 	public void onQuit(String label, String[] args) {
