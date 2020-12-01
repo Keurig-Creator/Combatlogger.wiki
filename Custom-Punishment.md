@@ -1,4 +1,4 @@
-# How to create a Custom Punishment
+
 
 ## Create a Custom Punishment
 Creating a basic punishment
